@@ -26,7 +26,7 @@ execution:
       - data/selected_users.csv
 
 scenarios:
-  performance-test2:
+  mcat-mrs10:
     script: performance-test.jmx
 
 settings:
