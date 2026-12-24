@@ -43,12 +43,12 @@ modules:
       host: example.com       # only used if the .jmx reads ${__P(host)}; this .jmx uses BASE_URL_1
   cloud:                      # provisioning: cloud
     test: mcat-mrs10
-    project: 2620955          # <-- BlazeMeter project ID (number, no quotes)
+    project: 2621118          # <-- BlazeMeter project ID (number, no quotes)
     # workspace: 222222       # optional: workspace ID, when the key sees several
     report-name: performance-test2  # replaced per run by the workflow
   blazemeter:                 # provisioning: local (reports to BlazeMeter)
     test: mcat-mrs10
-    project: 2620955          # <-- same project ID
+    project: 2621118          # <-- same project ID
     report-name: performance-test2  # replaced per run by the workflow
     public-report: false
 
