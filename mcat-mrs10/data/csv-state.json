@@ -1,25 +1,6 @@
 {
   "application": "mcat-mrs10",
   "consumed_not_deleted": {},
-  "runs": 4,
-  "set_aside": {
-    "users_001.csv": {
-      "at": "2026-12-24T13:59:25Z",
-      "report": "",
-      "result": "failure",
-      "run_id": "51599758827"
-    },
-    "users_002.csv": {
-      "at": "2026-12-24T14:06:45Z",
-      "report": "",
-      "result": "failure",
-      "run_id": "51600639316"
-    },
-    "users_003.csv": {
-      "at": "2026-12-24T14:18:10Z",
-      "report": "",
-      "result": "failure",
-      "run_id": "51602660444"
-    }
-  }
+  "runs": 0,
+  "set_aside": {}
 }
