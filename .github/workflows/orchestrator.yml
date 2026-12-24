@@ -27,8 +27,6 @@ on:
         description: "Application to test (its folder in this repository)"
         type: choice
         options:
-          - performance-test2
-          - mcat-mrs3
           - mcat-mrs10
       provisioning:
         description: "cloud = BlazeMeter engines, local = this runner"
