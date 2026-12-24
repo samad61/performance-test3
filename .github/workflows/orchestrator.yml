@@ -29,6 +29,7 @@ on:
         options:
           - performance-test2
           - mcat-mrs3
+          - mcat-mrs10
       provisioning:
         description: "cloud = BlazeMeter engines, local = this runner"
         type: choice
