@@ -12,7 +12,7 @@
 
 execution:
   - executor: jmeter
-    scenario: performance-test2
+    scenario: mcat-srs10
     concurrency: 3            # virtual users; every pool CSV file needs at least this many data rows
     ramp-up: 1m
     hold-for: 15m
@@ -26,7 +26,7 @@ execution:
       - data/selected_users.csv
 
 scenarios:
-  performance-test2:
+  mcat-srs10:
     script: performance-test.jmx
 
 settings:
