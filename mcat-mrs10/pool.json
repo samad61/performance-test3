@@ -1,6 +1,6 @@
 {
   "workspace_id": 2051445,
-  "folder_name": "MCAR_MRS10_CSV_POOL",
+  "folder_name": "MCAT_MRS10_CSV_POOL",
   "pattern": "*.csv",
   "low_threshold": 2
 }
