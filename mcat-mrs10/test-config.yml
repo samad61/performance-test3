@@ -15,7 +15,7 @@ execution:
     scenario: mcat-mrs10
     concurrency: 3            # virtual users; every pool CSV file needs at least this many data rows
     ramp-up: 1m
-    hold-for: 15m
+    hold-for: 5m
     # cloud only: engines per BlazeMeter location (ids: run Taurus with
     # -o modules.cloud.dump-locations=true). Each engine reads its own copy of
     # selected_users.csv with its own counter.
