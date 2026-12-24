@@ -1,0 +1,4 @@
+*/data/selected_users.csv
+*/artifacts/
+__pycache__/
+*.pyc
