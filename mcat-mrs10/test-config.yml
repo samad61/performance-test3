@@ -12,7 +12,7 @@
 
 execution:
   - executor: jmeter
-    scenario: performance-test2
+    scenario: mcat-mrs10
     concurrency: 3            # virtual users; every pool CSV file needs at least this many data rows
     ramp-up: 1m
     hold-for: 15m
@@ -42,12 +42,12 @@ modules:
       protocol: https
       host: example.com       # only used if the .jmx reads ${__P(host)}; this .jmx uses BASE_URL_1
   cloud:                      # provisioning: cloud
-    test: performance-test2
+    test: mcat-mrs10
     project: 2620955          # <-- BlazeMeter project ID (number, no quotes)
     # workspace: 222222       # optional: workspace ID, when the key sees several
     report-name: performance-test2  # replaced per run by the workflow
   blazemeter:                 # provisioning: local (reports to BlazeMeter)
-    test: performance-test2
+    test: mcat-mrs10
     project: 2620955          # <-- same project ID
     report-name: performance-test2  # replaced per run by the workflow
     public-report: false
